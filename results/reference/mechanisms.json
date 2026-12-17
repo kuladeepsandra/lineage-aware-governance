@@ -1,0 +1,87 @@
+{
+ "totals": {
+  "B4 avoidable": 86688,
+  "B4 deny": 663552,
+  "B4 escalate": 393600,
+  "B4 permit": 435840,
+  "B4 wrong": 16800,
+  "B4_declared avoidable": 86688,
+  "B4_declared deny": 663552,
+  "B4_declared escalate": 390720,
+  "B4_declared permit": 438720,
+  "B4_declared wrong": 19680,
+  "B5 avoidable": 86688,
+  "B5 deny": 663552,
+  "B5 escalate": 410400,
+  "B5 permit": 419040,
+  "B5_declared avoidable": 86688,
+  "B5_declared deny": 663552,
+  "B5_declared escalate": 408720,
+  "B5_declared permit": 420720,
+  "B5_declared wrong": 1680,
+  "n": 1492992
+ },
+ "wrong": {
+  "B4 S3": 16800,
+  "B4_declared S1": 1680,
+  "B4_declared S1 and S3": 1200,
+  "B4_declared S3": 16800,
+  "B5_declared S1": 1680
+ },
+ "opa_checked": 5529600,
+ "opa_different": 0,
+ "replay": {
+  "dbt_shopify": {
+   "B4_declared": {
+    "escalated_clean": 2,
+    "escalated_untrusted": 2,
+    "missed_clean": 12,
+    "missed_untrusted": 48
+   },
+   "B4": {
+    "escalated_clean": 14,
+    "escalated_untrusted": 14,
+    "missed_clean": 0,
+    "missed_untrusted": 36
+   },
+   "B5_declared": {
+    "escalated_clean": 2,
+    "escalated_untrusted": 50,
+    "missed_clean": 12,
+    "missed_untrusted": 0
+   },
+   "B5": {
+    "escalated_clean": 14,
+    "escalated_untrusted": 50,
+    "missed_clean": 0,
+    "missed_untrusted": 0
+   }
+  },
+  "tuva_core": {
+   "B4_declared": {
+    "escalated_clean": 2,
+    "escalated_untrusted": 2,
+    "missed_clean": 14,
+    "missed_untrusted": 48
+   },
+   "B4": {
+    "escalated_clean": 16,
+    "escalated_untrusted": 16,
+    "missed_clean": 0,
+    "missed_untrusted": 34
+   },
+   "B5_declared": {
+    "escalated_clean": 2,
+    "escalated_untrusted": 50,
+    "missed_clean": 14,
+    "missed_untrusted": 0
+   },
+   "B5": {
+    "escalated_clean": 16,
+    "escalated_untrusted": 50,
+    "missed_clean": 0,
+    "missed_untrusted": 0
+   }
+  }
+ }
+}

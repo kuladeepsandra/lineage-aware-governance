@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these artefacts, please cite this software archive."
+title: "Lineage-Aware Governance for AI-Native Data Platforms: supplementary artefacts (agent-aware lineage facets, autonomy-gate policy, forensic queries)"
+type: software
+version: "1.0.0"
+# Add date-released here on the day of release.
+license: MIT
+authors:
+  - family-names: Sandra
+    given-names: Kuladeep
+    affiliation: "Independent Researcher, Austin, TX, USA"
+    orcid: "https://orcid.org/0009-0008-3956-2197"
+  - family-names: Gankidi
+    given-names: Thirupathi
+    affiliation: "Independent Researcher, Austin, TX, USA"
+    orcid: "https://orcid.org/0009-0005-0883-387X"
+  - family-names: "Ramesh Kumar"
+    given-names: Ashwin
+    affiliation: "Independent Researcher, Scottsdale, AZ, USA"
+    orcid: "https://orcid.org/0009-0007-3996-6856"
+  - family-names: Patelkhana
+    given-names: Venkata Phani
+    affiliation: "Independent Researcher, Austin, TX, USA"
+    orcid: "https://orcid.org/0009-0007-3757-7785"
+  - family-names: Devadass
+    given-names: Saravanan
+    affiliation: "Independent Researcher, Leander, TX, USA"
+    orcid: "https://orcid.org/0009-0002-7978-935X"
+keywords:
+  - agentic AI
+  - AI governance
+  - data lineage
+  - OpenLineage
+  - policy as code
+  - Open Policy Agent
+  - maturity model

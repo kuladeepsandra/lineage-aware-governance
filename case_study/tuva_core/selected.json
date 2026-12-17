@@ -1,0 +1,452 @@
+[
+ {
+  "sha": "599e953e10fba61352bfb6e7d64c2a9b58335fb1",
+  "parent": "465927a0512e96ad480eb8c466a0c01598878b75",
+  "date": "2026-11-11T04:21:11Z",
+  "model": "core__medication",
+  "path": "models/core/final/core__medication.sql",
+  "before": "251959d3f74b034ca3c99bb241dc98f74903fb87ea93b87bb02179efdb0fba28",
+  "after": "7e9a6b1865cabd2dee344da5dcc10b920df078c42981595974579cf815fb72dc"
+ },
+ {
+  "sha": "c69f6009259adf81c52f849e89b803d361c177af",
+  "parent": "1e20074052e4ac849747e72231c2a2fe55866090",
+  "date": "2026-10-09T05:03:45Z",
+  "model": "normalized__medical_claim_diagnoses",
+  "path": "models/normalized_layer/final/normalized__medical_claim_diagnoses.sql",
+  "before": "445a1c137aca57777ce565697126cadd3b661ad54ee8474e569d70f0d2d3266b",
+  "after": "bbcd2f88cc8b6d96c42922d0f72e40c3cb606793e75e16500d329fb71b6e4e3c"
+ },
+ {
+  "sha": "37a08d48cd41a36106526b33a1b53d30f32dc961",
+  "parent": "11aa97b07a2e09ea23441526f675fdbb7e298d35",
+  "date": "2026-09-03T03:24:41Z",
+  "model": "core__procedure",
+  "path": "models/core/final/core__procedure.sql",
+  "before": "4994d56a690372bc1b3a278a093384da7e488c57d4e7c36d75a300f0d2925f18",
+  "after": "3523f2781f2c27f8c471c6a7db58beadf75027f47957152aafcc891a8e4ac387"
+ },
+ {
+  "sha": "11aa97b07a2e09ea23441526f675fdbb7e298d35",
+  "parent": "b6cda907b3694e58117861dee9a986f17c25cc49",
+  "date": "2026-09-02T17:30:51Z",
+  "model": "core__condition",
+  "path": "models/core/final/core__condition.sql",
+  "before": "29e290cb7f94f5bd5c6b76ef07f0884539fbbeed950cab95dcba376b70ae7012",
+  "after": "3bc636ea7b2d3e8574d2f431d1c1fbb662a850da374488f770dcc8037a39a338"
+ },
+ {
+  "sha": "b6cda907b3694e58117861dee9a986f17c25cc49",
+  "parent": "49b561b7b4e0789c133b257997075a8f12eb1ee3",
+  "date": "2026-09-02T03:53:49Z",
+  "model": "normalized__procedure",
+  "path": "models/normalized_layer/final/normalized__procedure.sql",
+  "before": "8f3b7013cf5549b679e1f0c8cf51e313ad86d85701c813ac9bf01de35114f147",
+  "after": "ac9e9a5ed4f738d7480f825e9b5d358198aa2abf96b87d766d322f03f287099d"
+ },
+ {
+  "sha": "f327e4c993df5bc80282ebd6dc9db3c1d04af5c7",
+  "parent": "40246b6b184c905732a3d65efb67e3a60233f9b9",
+  "date": "2026-09-01T18:42:36Z",
+  "model": "core__condition",
+  "path": "models/core/final/core__condition.sql",
+  "before": "90b58be290856a5ad044be7a9fdc59d493014581b872c9ef928b92ff1fd82f54",
+  "after": "29e290cb7f94f5bd5c6b76ef07f0884539fbbeed950cab95dcba376b70ae7012"
+ },
+ {
+  "sha": "40246b6b184c905732a3d65efb67e3a60233f9b9",
+  "parent": "aa441e9f54642f5d1dc986f7b0a8677bf0802263",
+  "date": "2026-09-01T17:27:12Z",
+  "model": "core__cost",
+  "path": "models/core/final/core__cost.sql",
+  "before": "384ec669edff9796db1421f5dff05b91e633acf6f2336d315aa1968eeec28b04",
+  "after": "e4b1a31cf87189d6ff523db72a5311985e28f828abfb032ef8abc5e5328af539"
+ },
+ {
+  "sha": "aa441e9f54642f5d1dc986f7b0a8677bf0802263",
+  "parent": "d7f1ed0227003cba85914aadf8c2164320e52c77",
+  "date": "2026-08-31T16:01:40Z",
+  "model": "normalized__pharmacy_claim",
+  "path": "models/normalized_layer/final/normalized__pharmacy_claim.sql",
+  "before": "37fb65bb91cc0c27fe44c958490ba77a55ca030c2e92ecab6e51d97c42896882",
+  "after": "9885cb289eeb0015ffe84b10d6753dd28a830d7b6382e30462817422eff49261"
+ },
+ {
+  "sha": "74e1c9aa73717f13a83d5e0043bed044ff229739",
+  "parent": "442d5bbd4b837b6a89f40cea35d57b0d124f0734",
+  "date": "2026-08-31T06:01:47Z",
+  "model": "encounters__combined_claim_line_crosswalk",
+  "path": "models/claims_preprocessing/encounters/intermediate/encounters__combined_claim_line_crosswalk.sql",
+  "before": "04c8da758bdf08315d54130f8561379df7c4b2e687fbe240007a175632ba4962",
+  "after": "736d2a1c47b32e5bc11e46eb1ce5282ad8ee7294cd5f4f38d2bf9d60bfa18a7d"
+ },
+ {
+  "sha": "449d1548c379f210923e2db9246669c1d3826e8f",
+  "parent": "19f7683038d2d56b3d5f111c80baf258225f1ed1",
+  "date": "2026-08-28T15:49:21Z",
+  "model": "inpatient_rehab__encounter_grain",
+  "path": "models/claims_preprocessing/encounters/final/inpatient_rehab__encounter_grain.sql",
+  "before": "3c13292f1ae8ecd775b935099ac3ffbe91f0a8b06bd60af846ea4bde934201b8",
+  "after": "7fbc381e013ceff2be8ec3662718424f52f6d9754d27d1ad52c737bb7b2ee37f"
+ },
+ {
+  "sha": "19f7683038d2d56b3d5f111c80baf258225f1ed1",
+  "parent": "767e18ce4c063153eca55e40dbcebdd1285fb44e",
+  "date": "2026-08-28T04:16:18Z",
+  "model": "core__practitioner",
+  "path": "models/core/final/core__practitioner.sql",
+  "before": "8017e5f2cae49eda6da615634f0b7b6cc0f497aa31d758bfa30d6da1f8c4a03e",
+  "after": "18a32266dd34333352243d340fe457fb5dfca9fc715a21df1e92479143ac06c9"
+ },
+ {
+  "sha": "e37271d62c6f94cc4bb42a57ba7144ebe2848f61",
+  "parent": "870942083f2681a123c695fbc8c49ae0f838ed44",
+  "date": "2026-08-28T02:01:53Z",
+  "model": "core__person_id_crosswalk",
+  "path": "models/core/final/core__person_id_crosswalk.sql",
+  "before": "81fcc56196258c3cfe41c0272e9ec6873702722fc0b460776d24b88674f29129",
+  "after": "f3e552ec49116d3221f4306f4bc193e266b57400c5e4f0d55c9d480855b3581d"
+ },
+ {
+  "sha": "870942083f2681a123c695fbc8c49ae0f838ed44",
+  "parent": "df92cf3b2cc8321d052eac9d9e98b214a232c7ed",
+  "date": "2026-08-27T22:44:22Z",
+  "model": "service_category__service_category_grouper",
+  "path": "models/claims_preprocessing/service_category/final/service_category__service_category_grouper.sql",
+  "before": "eba3230d1ad1def71d02fe53334cf3f952d4d50de3558d2df2f37529c27727ea",
+  "after": "8654e5c76e057b2c5e2c8d74546befd64f60cc69e91e3660c26706d4b41f0d2b"
+ },
+ {
+  "sha": "df92cf3b2cc8321d052eac9d9e98b214a232c7ed",
+  "parent": "9cb91c9cb7e2bfcff48c75c0b95c095321e21820",
+  "date": "2026-08-27T21:45:39Z",
+  "model": "normalized__eligibility",
+  "path": "models/normalized_layer/final/normalized__eligibility.sql",
+  "before": "d5bbd619f5631659d2e4d43ad20429b3e11531219564d45b7c10074589802d88",
+  "after": "0ccad86070657c5de56cc091f75b2ba0cbcf3e9ce976c03535de0529f34e27b8"
+ },
+ {
+  "sha": "9cb91c9cb7e2bfcff48c75c0b95c095321e21820",
+  "parent": "6d6b454eadfad23382fe19cabaaecb0feee6cb50",
+  "date": "2026-08-27T20:31:14Z",
+  "model": "service_category__inpatient_substance_use_professional",
+  "path": "models/claims_preprocessing/service_category/intermediate/service_category__inpatient_substance_use_professional.sql",
+  "before": "c92e2ee6636e2cfb23460c87d891b708de4b014c714f39b866a411745b69fd4b",
+  "after": "be4e76cd9e9cf6851a6a030e0b2553fb0847faa6259514f356c2ab48b9378019"
+ },
+ {
+  "sha": "19f50c9109cb793317c0f484f809fe6c61616096",
+  "parent": "ffb9a7238e4f06747aa4e65030427da7cc7ffd2f",
+  "date": "2026-08-27T05:20:55Z",
+  "model": "service_category__office_based_surgery_professional",
+  "path": "models/claims_preprocessing/service_category/intermediate/service_category__office_based_surgery_professional.sql",
+  "before": "997e6a7b00193cd8af22adf9d64c9f674bfaecb1853f9725d036eae66630cd59",
+  "after": "00e206c6dfd0c82644a67d9ee3050c77066987ac52646b04801e7edb47419d1d"
+ },
+ {
+  "sha": "ffb9a7238e4f06747aa4e65030427da7cc7ffd2f",
+  "parent": "5991e08d2a5a65739f80991be434e5263b334a97",
+  "date": "2026-08-27T04:32:00Z",
+  "model": "normalized__eligibility_remove_duplicates",
+  "path": "models/normalized_layer/intermediate/normalized__eligibility_remove_duplicates.sql",
+  "before": "ebb5ae3c46cb7154fac4ee22195638ccc6dcb10f615b14224ceedd76a3191cb8",
+  "after": "d2fce9a767e8c6922a8d6e466ff03eca78149d924ce89c32dd704e3b19f82e84"
+ },
+ {
+  "sha": "87fbfd2f2f9c182d29169a9f3fffd568df60a70d",
+  "parent": "e2971824a067b33922d590d7bf64e7dd87d03267",
+  "date": "2026-08-27T03:32:18Z",
+  "model": "normalized__immunization",
+  "path": "models/normalized_layer/final/normalized__immunization.sql",
+  "before": "c8da35be0dcf0f062f6b0be97299c9b653f3e894aa2fdf0c9089bc9283e7f166",
+  "after": "65d999ae833c969b22487fefaa55303742190108c9daf658c1e398965fe47942"
+ },
+ {
+  "sha": "e2971824a067b33922d590d7bf64e7dd87d03267",
+  "parent": "52c44b172ddbe5fe56f2089333f021474a167a54",
+  "date": "2026-08-25T20:27:11Z",
+  "model": "core__pharmacy_claim",
+  "path": "models/core/final/core__pharmacy_claim.sql",
+  "before": "cf83b7be2aae37d101a39f0ae008416720dcd837566f843ab6d7f421476faec5",
+  "after": "e99b2d71ba4c1ce31c46e333d553e76df21d727a6a0d023e67ca006920a48e81"
+ },
+ {
+  "sha": "52c44b172ddbe5fe56f2089333f021474a167a54",
+  "parent": "47c94ad6b7ce0885dc044b7ae516ce5302cb5c73",
+  "date": "2026-08-24T19:08:14Z",
+  "model": "data_quality__medical_claim_claim_flags",
+  "path": "models/data_quality/logical/data_quality__medical_claim_claim_flags.sql",
+  "before": "8d72f278436104a939da3d05efb02e0e0aadb9b7bd69fc98f3d35ecafbbd8d9b",
+  "after": "1705873030628ed583ecea2b4b372281b6aaf457a65b24db5cabd9b83d60f813"
+ },
+ {
+  "sha": "47c94ad6b7ce0885dc044b7ae516ce5302cb5c73",
+  "parent": "f90d5fb3c34db92985fa3bc04ef9e44073c634b4",
+  "date": "2026-08-23T07:24:55Z",
+  "model": "data_quality__structural_expected_columns",
+  "path": "models/data_quality/structural/data_quality__structural_expected_columns.sql",
+  "before": "69992e6031ba6c96ef71449a2ac2a0d616076dc4c2ee4f900fc78a34976ada96",
+  "after": "ab566c6a32553987e66b92c6652348a04f6ffb0137031d93097ef5e029cc7a27"
+ },
+ {
+  "sha": "2bf7ecf37fb5e3866c1116d41cd729c3c495e470",
+  "parent": "10b9eb73894a00547221fb19ef614542c188f4ba",
+  "date": "2026-08-19T18:03:42Z",
+  "model": "outpatient_hospice__generate_encounter_id",
+  "path": "models/claims_preprocessing/encounters/intermediate/outpatient_hospice/outpatient_hospice__generate_encounter_id.sql",
+  "before": "adc1012a35f88df4c9ba342598d1304d5b771b0b599db9d27728000668e68f25",
+  "after": "584697274ed26397f6b35cfdc01979aa00fba0c7ad453a4de18175b9a45c8c0e"
+ },
+ {
+  "sha": "8a730acb3a12ffd764c2741b504d20c4f8bc2908",
+  "parent": "9b59760465c757e94a41b4ac2cede7c40c2e9086",
+  "date": "2026-07-02T23:09:55Z",
+  "model": "hcc_recapture__int_determine_gap_status",
+  "path": "models/data_marts/hcc_recapture/intermediate/hcc_recapture__int_determine_gap_status.sql",
+  "before": "02701732b47d473cf749e9977d9307a50e13340ec3139bcdcd8136d7000dfeb2",
+  "after": "f9a4b0025454611c46ac70f24fc27b8a42a2562a97a2e3fc0936d063acfe1871"
+ },
+ {
+  "sha": "9b59760465c757e94a41b4ac2cede7c40c2e9086",
+  "parent": "434ff3ff70cd1cac53ba80e8291273b668bf281a",
+  "date": "2026-06-30T01:00:22Z",
+  "model": "hcc_recapture__int_gap_status",
+  "path": "models/data_marts/hcc_recapture/intermediate/hcc_recapture__int_gap_status.sql",
+  "before": "1dc2183f6b4b1e510320b9b08e7d41df686be6be7e1d45a5392bec40572f13a3",
+  "after": "982d3daba07b487473d19ecd57983bff35c0561a894b433e0ea46ecc34c8d10d"
+ },
+ {
+  "sha": "cf32ede42efa0340d9f96a4ebf23a6208dbf19e6",
+  "parent": "19be9d700e1998ee4955e496d7969ba84f2f1aa2",
+  "date": "2026-05-18T23:55:52Z",
+  "model": "core__location",
+  "path": "models/core/final/core__location.sql",
+  "before": "69d6f17ac94d3d84ab34b696826d4c5f46f5425b153b77203a1f5754ee917a38",
+  "after": "b7ae7eb80e20c2f6da45ff1def6fc9f0dbb0f74ba1a332ce6660aa31b2cf0464"
+ },
+ {
+  "sha": "19be9d700e1998ee4955e496d7969ba84f2f1aa2",
+  "parent": "6be34c7add402a897dd020fa51c6be586847eb41",
+  "date": "2026-05-18T20:04:39Z",
+  "model": "hcc_recapture__int_gap_status",
+  "path": "models/data_marts/hcc_recapture/intermediate/hcc_recapture__int_gap_status.sql",
+  "before": "85fa2d1541b602c2679f856258d92c7f2c3d9d63f26bf82e5776724d16a987b4",
+  "after": "1dc2183f6b4b1e510320b9b08e7d41df686be6be7e1d45a5392bec40572f13a3"
+ },
+ {
+  "sha": "3e305cadcd74578ea3449b40fb4ac32c2040b573",
+  "parent": "8ee7073e552488ef00da3bfb006b2cfa9fa2a5f6",
+  "date": "2026-04-29T18:27:06Z",
+  "model": "emergency_department__generate_encounter_id_pre_sort",
+  "path": "models/claims_preprocessing/encounters/intermediate/emergency_department/emergency_department__generate_encounter_id_pre_sort.sql",
+  "before": "9e449f3d8dc8c00b50907057c1e958dce68ad30156b32d55be1c97337531f612",
+  "after": "2b94c5ae5cf8ea6e651430f36732c810e2c22a7d243b2c159b7526e79063d473"
+ },
+ {
+  "sha": "8ee7073e552488ef00da3bfb006b2cfa9fa2a5f6",
+  "parent": "0ead44be40cd03041cb4f0e003b9724d59622f49",
+  "date": "2026-04-29T17:54:36Z",
+  "model": "cms_hcc__int_members",
+  "path": "models/data_marts/cms_hcc/intermediate/cms_hcc__int_members.sql",
+  "before": "1198595851048f2d518abb14c5d6072a59f81267422800c8cc379ac1b8c20348",
+  "after": "3d964cc74c398508b81214ee0f7d3454be623c44a10e40395cb08c4875c7f629"
+ },
+ {
+  "sha": "8da283acb037c9a22b0c49d1612569dbc68c707a",
+  "parent": "35469b106c58b67abbfe2d2d219c7812b65a0ca4",
+  "date": "2026-04-24T03:51:05Z",
+  "model": "data_quality__structural",
+  "path": "models/data_quality/structural/data_quality__structural.sql",
+  "before": "620b0de397c06d660562a71f03d7d3319512d1fd0f9368d05da8d40bffcdd7c8",
+  "after": "43db5992d7c66ef85cd22f58313a6413963fd82a688a5d01f99c755ca83649ab"
+ },
+ {
+  "sha": "35469b106c58b67abbfe2d2d219c7812b65a0ca4",
+  "parent": "1241cb18f755a344cc471fe2fac5b08592e5f42a",
+  "date": "2026-04-23T21:44:03Z",
+  "model": "data_quality__structural",
+  "path": "models/data_quality/structural/data_quality__structural.sql",
+  "before": "209edefafa1c69b6940641bdf21573562b812fe217972430cec2368b0df2092b",
+  "after": "620b0de397c06d660562a71f03d7d3319512d1fd0f9368d05da8d40bffcdd7c8"
+ },
+ {
+  "sha": "1241cb18f755a344cc471fe2fac5b08592e5f42a",
+  "parent": "5a38145b7e6ec1ee9126346954464ef028cc57de",
+  "date": "2026-04-21T03:42:40Z",
+  "model": "data_quality__testing_summary",
+  "path": "models/data_quality/legacy/data_quality__testing_summary.sql",
+  "before": "8d0280c59ef170e5aa1d14b030f9cd9cafd39a5953e70de8a534431926fd8339",
+  "after": "21ab45f2973c99cf969352143d795516307e5bafeac7b53b25fb2f71e3606bc8"
+ },
+ {
+  "sha": "5a38145b7e6ec1ee9126346954464ef028cc57de",
+  "parent": "16b0ad0be3c73f5063d068ac10fd0303bf28fcc8",
+  "date": "2026-04-20T14:52:17Z",
+  "model": "input_layer__provider_attribution",
+  "path": "models/input_layer/input_layer__provider_attribution.sql",
+  "before": "e70d2c00f80a2b7445da11edc310de8037e55ea45e59fb7a0a77c1df8d254d94",
+  "after": "46a357876379b17463d53659ef9d7f34c64834f5376c3159f5555fcdd29c7c4d"
+ },
+ {
+  "sha": "16b0ad0be3c73f5063d068ac10fd0303bf28fcc8",
+  "parent": "8531e9a393e43e0500ac9c384f3c8a36fbfa14ca",
+  "date": "2026-04-16T19:57:24Z",
+  "model": "data_quality__lab_result_specimen",
+  "path": "models/data_quality/dqi/intermediate/atomic_checks/clinical/lab_result/data_quality__lab_result_specimen.sql",
+  "before": "ed9fa284f32b774a87ff727d55d2faa3b51c6b4ab9bfcdc6fc2db956e0656f6d",
+  "after": "f4f97edc6c11819e4373b49ef64035dde8b7e3c08d5db202f76f39930ccc5d53"
+ },
+ {
+  "sha": "3196b29da2b3374c4cd139a064535de2a610b797",
+  "parent": "2d5120b4205b1a0139fe29ad283deb77f26ee4c9",
+  "date": "2026-04-15T20:53:03Z",
+  "model": "outpatient_hospital_or_clinic__generate_encounter_id",
+  "path": "models/claims_preprocessing/encounters/intermediate/outpatient_hospital_or_clinic/outpatient_hospital_or_clinic__generate_encounter_id.sql",
+  "before": "262df6f28f1557c56fbc691e2ee8d94af6e2db8982781ad6d5a3d540973f2e02",
+  "after": "783b8f14823231acb9ba282092a51b9579c8dffc5ca2fc6be226caf943ebfd12"
+ },
+ {
+  "sha": "2b73f1913615585b8f5f610d6ba93aa5ac9face2",
+  "parent": "54dc12a2115118464da2914d891fbea3167f810a",
+  "date": "2026-03-18T18:05:56Z",
+  "model": "core__stg_claims_eligibility",
+  "path": "models/core/staging/core__stg_claims_eligibility.sql",
+  "before": "b75b4926219983502473eccb25c4e54c1aee9e80cabf7afa06886e3867541888",
+  "after": "75b7e6934dd44a39911f2251ab24f3047b0c57279b33b410de64cec1793a2536"
+ },
+ {
+  "sha": "77ab21c410059e87202212dd8bbea439c696f47f",
+  "parent": "644f2c5cb8fb254e55838e752d9944d305739ca7",
+  "date": "2026-03-18T13:31:30Z",
+  "model": "cms_hcc__int_members",
+  "path": "models/data_marts/cms_hcc/intermediate/cms_hcc__int_members.sql",
+  "before": "3a245af8d4707411efe3b68351a48936e7aac2d42dcec742bb5f581198526648",
+  "after": "f229a85c9dcb65a5f9910669ec5722946fc1a620c72061c102180bd3d105eef7"
+ },
+ {
+  "sha": "644f2c5cb8fb254e55838e752d9944d305739ca7",
+  "parent": "714ad7a7665a61f16d735b211295630e6fada32d",
+  "date": "2026-03-16T05:10:57Z",
+  "model": "urgent_care__encounter_grain",
+  "path": "models/claims_preprocessing/encounters/final/urgent_care__encounter_grain.sql",
+  "before": "c469b24cea6a1b8028a95740077829ed6ca608dcfd90ffceca37cb18b102d646",
+  "after": "dbd8a2bd50663ab220bcada3cd00df657047a0ff878946c794284b1be9437cbe"
+ },
+ {
+  "sha": "714ad7a7665a61f16d735b211295630e6fada32d",
+  "parent": "7c8f741ee16d4025ccd1cf1345911a660a9b9dfe",
+  "date": "2026-03-16T05:07:54Z",
+  "model": "cms_hcc__stg_core__eligibility",
+  "path": "models/data_marts/cms_hcc/staging/cms_hcc__stg_core__eligibility.sql",
+  "before": "ec750796c92f4e8bb7b9e14391d561890919d735dd965b207b0cd0e05b5dabc1",
+  "after": "4ae863113643b5ef805b3e635c0ae1740be91276d5c87fe3fa54e98c8e05bdfb"
+ },
+ {
+  "sha": "ea6868737a0c0edb7b4ffade8f977faa7e12cab8",
+  "parent": "64a9aff4febf54e405b4c91d681b4dedb96a38b7",
+  "date": "2026-03-09T15:21:04Z",
+  "model": "cms_hcc__int_disabled_interaction_factors",
+  "path": "models/cms_hcc/intermediate/factors/cms_hcc__int_disabled_interaction_factors.sql",
+  "before": "8f1d9972437e5b58962a50f27cd8ee5aac0964ac28542f2e491ea60ae0b93f47",
+  "after": "ee37bc85d9531067f37fba8a6389e66b7d2296b56443db55499f799854080b7d"
+ },
+ {
+  "sha": "64a9aff4febf54e405b4c91d681b4dedb96a38b7",
+  "parent": "a689a7b5b8cb466e819856b10cca8ed74fa2dfe4",
+  "date": "2026-03-09T14:47:41Z",
+  "model": "cms_hcc__int_members",
+  "path": "models/cms_hcc/intermediate/cms_hcc__int_members.sql",
+  "before": "3d0dbfb7eefbbf811147ed35b862e520fdb3fa74aae99f115a2dd934bcb11967",
+  "after": "be16ea3e46d777aa97df506a876658c72d37ac47ec734ad35a11d9249fbb5fdc"
+ },
+ {
+  "sha": "a689a7b5b8cb466e819856b10cca8ed74fa2dfe4",
+  "parent": "fa84ed4752c4f2de860a338dedd8ad0069217b5d",
+  "date": "2026-03-09T13:35:03Z",
+  "model": "core__medical_claim",
+  "path": "models/core/final/core__medical_claim.sql",
+  "before": "74af925dc4895dcecefc5d30de8d5801354aae69911986beb9da7955d658277a",
+  "after": "27a49921d9fd40065a0b14c870cee74c92033e9f8db5b9faa8ab4bdb79587d91"
+ },
+ {
+  "sha": "2434027e5fc3606c55d3a0212611a41c7b8349e3",
+  "parent": "71c727c63b3b59126d6aaa24c308ac7ed4de21b8",
+  "date": "2026-03-08T22:31:02Z",
+  "model": "cms_hcc__stg_core__eligibility",
+  "path": "models/cms_hcc/staging/cms_hcc__stg_core__eligibility.sql",
+  "before": "f746e264ffae6191b550fe8a76a10a88741ca228c71436cb97b1c398a2a15826",
+  "after": "ec750796c92f4e8bb7b9e14391d561890919d735dd965b207b0cd0e05b5dabc1"
+ },
+ {
+  "sha": "71c727c63b3b59126d6aaa24c308ac7ed4de21b8",
+  "parent": "0d5b7ebf8d9442eb3e2da45491d7ae13e4c71f32",
+  "date": "2026-03-08T22:12:58Z",
+  "model": "data_quality__claim_hcpcs_code",
+  "path": "models/data_quality/dqi/intermediate/atomic_checks/claims/medical/data_quality__claim_hcpcs_code.sql",
+  "before": "9d12cab83298df624c885232bc5fb75e7171ececec8af552f54bef1930b7bc63",
+  "after": "473dd51842f3bf68b32f4483e9191af7a535338bd2af5bf8390b1084121e7b92"
+ },
+ {
+  "sha": "0d5b7ebf8d9442eb3e2da45491d7ae13e4c71f32",
+  "parent": "b876fb518ac7aa24bb338a25cb3655f03cdb588d",
+  "date": "2026-03-08T21:17:08Z",
+  "model": "cms_hcc__int_eligible_conditions",
+  "path": "models/cms_hcc/intermediate/cms_hcc__int_eligible_conditions.sql",
+  "before": "ff799827be4b811552091f33ad941a2d122c0f67052eccc8d4b0690beec8678a",
+  "after": "13242e6a7896c192554b381daad8a25798ee89a193df44b97986b9f36b018801"
+ },
+ {
+  "sha": "b876fb518ac7aa24bb338a25cb3655f03cdb588d",
+  "parent": "d245a536f27af0fb99c8aadd228edff698382fdb",
+  "date": "2026-03-08T20:41:11Z",
+  "model": "core__stg_claims_condition",
+  "path": "models/core/staging/core__stg_claims_condition.sql",
+  "before": "c2285b24c407dfdd3f2e2e20323a22042cf2c05ac584aafc911474dd61126ca9",
+  "after": "79fb2e220b93aaa496042a52064c8b714b8bd290453eab926940b0ba92a9435a"
+ },
+ {
+  "sha": "d245a536f27af0fb99c8aadd228edff698382fdb",
+  "parent": "dd628014ca3a668040dadba88a6402169d6a3eb3",
+  "date": "2026-03-08T20:32:33Z",
+  "model": "core__stg_claims_pharmacy_claim",
+  "path": "models/core/staging/core__stg_claims_pharmacy_claim.sql",
+  "before": "06070a8a1c2b17700b297d51ac1f1fe4c7893fb835647339ad32a19159aece3d",
+  "after": "76889a8be1b550aaa97a10e66734335058b67d557e89b4017fd2ac0ae825adcf"
+ },
+ {
+  "sha": "dd628014ca3a668040dadba88a6402169d6a3eb3",
+  "parent": "f2e223cd818e686f0ec521e9192892df0f9b74f8",
+  "date": "2026-03-08T19:43:11Z",
+  "model": "inpatient_long_term__encounter_grain",
+  "path": "models/claims_preprocessing/encounters/final/inpatient_long_term__encounter_grain.sql",
+  "before": "5206f0587d07b7c3e9e96cd316cc74efad5eea84c57fac2c875b59f8e77ec4cd",
+  "after": "1709b166bcb16ab0d46848a48a19716e2ed3217335a3363f10b1e57b1b728bb9"
+ },
+ {
+  "sha": "f2e223cd818e686f0ec521e9192892df0f9b74f8",
+  "parent": "62d11672ace7d912d48c6f114468db5f14ac7157",
+  "date": "2026-03-08T19:24:03Z",
+  "model": "data_quality__data_quality_claims_detail_union",
+  "path": "models/data_quality/dqi/intermediate/union_processing/claims/data_quality__data_quality_claims_detail_union.sql",
+  "before": "e2779d6a1d2c135e2326024cf2468323d113e85027cf3816cac2d6f6873f6fd3",
+  "after": "69fb61794574e9979d1d3c4ff963a380ada471691e5929f3646d4a5d24db4ff5"
+ },
+ {
+  "sha": "a1d95f16be48082447f1eb64c77ca1715f8191e0",
+  "parent": "f883300dc304735dfbd0e0b3ed0c9716553b045a",
+  "date": "2026-03-08T18:51:06Z",
+  "model": "core__stg_clinical_patient",
+  "path": "models/core/staging/core__stg_clinical_patient.sql",
+  "before": "e5e8d3dea4fca445914225e281de48ea42f4c34ebd8e992fd8fa7a9a5c9b501f",
+  "after": "618877eeba83d020edd93c6e801922c90cc942f90b9faab92f9247e854d45c0f"
+ },
+ {
+  "sha": "f883300dc304735dfbd0e0b3ed0c9716553b045a",
+  "parent": "6d429a0d309d32429bcb7215a39fc2fdbaaeb2ec",
+  "date": "2026-03-08T18:49:49Z",
+  "model": "cms_hcc__int_disease_factors",
+  "path": "models/cms_hcc/intermediate/factors/cms_hcc__int_disease_factors.sql",
+  "before": "ef928a25dfd84eafc026fbf5de3d14bc59ed76389a04bdb70c5ef125d45f1262",
+  "after": "d7cdfbb047f564ee64d62e41e7912f6b6cb0cd38a0dc1000ec5eaf3a9b6b9335"
+ }
+]

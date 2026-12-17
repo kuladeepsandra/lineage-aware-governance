@@ -1,0 +1,48 @@
+# Baseline B2: role permissions and declared risk
+package agentgate
+
+import rego.v1
+
+asset := data.assets[input.asset.name]
+agent := data.agents[input.agent.id]
+kind  := input.action.kind
+
+in_role if {
+  agent.levels[asset.domain] >= 0
+  kind in data.role_actions[agent.role] # the same role table as the complete policy
+  kind != "destructive"                  # no simpler design has a rule for destructive actions
+}
+
+# The same approval check as the complete policy
+by_person if {
+  input.approval.status == "approved"
+  input.approval.verified == true
+  input.approval.actionDigest == input.action.digest
+  some r in input.approval.approverRefs
+  startswith(r, "approver:")
+  r != input.agent.id
+}
+by_owner if { by_person; asset.owner in input.approval.approverRefs }
+rejected if input.approval.status == "rejected"
+
+tier := asset.risk_tier
+
+checks_pass if kind == "read"
+checks_pass if { kind != "read"; true }
+
+risk_ok if { kind == "read"; asset.classification != "restricted" }
+risk_ok if { kind == "read"; by_owner }
+risk_ok if { kind != "read"; input.action.environment != "prod" }
+risk_ok if { kind != "read"; tier == "low" }
+risk_ok if { kind != "read"; tier == "medium"; by_person }
+risk_ok if { kind != "read"; tier == "high"; by_owner }
+
+stop if not in_role
+stop if rejected
+
+decision := "deny" if {
+  stop
+} else := "permit" if {
+  checks_pass
+  risk_ok
+} else := "escalate"

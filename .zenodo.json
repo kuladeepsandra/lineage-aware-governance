@@ -1,0 +1,45 @@
+{
+  "title": "Lineage-Aware Governance for AI-Native Data Platforms: supplementary artefacts (agent-aware lineage facets, autonomy-gate policy, forensic queries)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Supplementary material for the article \"Lineage-Aware Governance for AI-Native Data Platforms: A Reference Architecture and Executable Policy for AI Agents\" (submitted for publication, 2026).</p><p>It contains: JSON Schemas for three agent-aware OpenLineage facets; OpenLineage events for the nine change attempts of the demonstration scenario; the autonomy-gate policy in Rego with 95 tests; forensic queries Q1 to Q4 with 13 probes that test the oversight audit (Q3), and the governance state needed to repeat each decision; a W3C PROV-O mapping; the regulatory crosswalk (NIST AI RMF, NIST AI 600-1, EU AI Act, ISO/IEC 42001, GDPR); the architecture figure; a script that validates the events and runs the queries; a bounded policy evaluation with 13 control removals and five simpler designs, its Python port, safety properties, policy variants, and raw results; and the documented literature search (OpenAlex query log, deduplicated records, two-stage screening protocol and every screening decision).</p>",
+  "creators": [
+    {
+      "name": "Sandra, Kuladeep",
+      "affiliation": "Independent Researcher, Austin, TX, USA",
+      "orcid": "0009-0008-3956-2197"
+    },
+    {
+      "name": "Gankidi, Thirupathi",
+      "affiliation": "Independent Researcher, Austin, TX, USA",
+      "orcid": "0009-0005-0883-387X"
+    },
+    {
+      "name": "Ramesh Kumar, Ashwin",
+      "affiliation": "Independent Researcher, Scottsdale, AZ, USA",
+      "orcid": "0009-0007-3996-6856"
+    },
+    {
+      "name": "Patelkhana, Venkata Phani",
+      "affiliation": "Independent Researcher, Austin, TX, USA",
+      "orcid": "0009-0007-3757-7785"
+    },
+    {
+      "name": "Devadass, Saravanan",
+      "affiliation": "Independent Researcher, Leander, TX, USA",
+      "orcid": "0009-0002-7978-935X"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "agentic AI",
+    "AI governance",
+    "data lineage",
+    "OpenLineage",
+    "policy as code",
+    "Open Policy Agent",
+    "maturity model",
+    "data engineering"
+  ],
+  "access_right": "open"
+}

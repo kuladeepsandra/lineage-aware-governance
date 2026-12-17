@@ -1,0 +1,740 @@
+{
+ "n": 2764800,
+ "same": 2764800,
+ "decisions": {
+  "corrected": {
+   "deny": 2341440,
+   "escalate": 196642,
+   "permit": 226718
+  },
+  "lineage": {
+   "deny": 2341440,
+   "escalate": 196442,
+   "permit": 226918
+  },
+  "taint": {
+   "deny": 2324160,
+   "escalate": 209190,
+   "permit": 231450
+  },
+  "binding": {
+   "deny": 2341440,
+   "escalate": 186006,
+   "permit": 237354
+  },
+  "owner": {
+   "deny": 2341440,
+   "escalate": 191794,
+   "permit": 231566
+  },
+  "twoperson": {
+   "deny": 2341440,
+   "escalate": 196498,
+   "permit": 226862
+  },
+  "freeze": {
+   "deny": 2229120,
+   "escalate": 303428,
+   "permit": 232252
+  },
+  "validation": {
+   "deny": 2341440,
+   "escalate": 180040,
+   "permit": 243320
+  },
+  "canary": {
+   "deny": 2341440,
+   "escalate": 196612,
+   "permit": 226748
+  },
+  "rollback": {
+   "deny": 2341440,
+   "escalate": 193700,
+   "permit": 229660
+  },
+  "levels": {
+   "permit": 343164,
+   "deny": 2256768,
+   "escalate": 164868
+  },
+  "labelsreq": {
+   "deny": 2194560,
+   "escalate": 266372,
+   "permit": 303868
+  },
+  "budget": {
+   "deny": 2116800,
+   "escalate": 410214,
+   "permit": 237786
+  },
+  "restricted": {
+   "deny": 2341440,
+   "escalate": 168994,
+   "permit": 254366
+  },
+  "gateway_drops_inherited_labels": {
+   "deny": 2332800,
+   "escalate": 202916,
+   "permit": 229084
+  },
+  "undo_role_check": {
+   "deny": 2280960,
+   "escalate": 254334,
+   "permit": 229506
+  },
+  "undo_approver_fix": {
+   "deny": 2280960,
+   "escalate": 253680,
+   "permit": 230160
+  },
+  "undo_annotation_fix": {
+   "deny": 2280960,
+   "escalate": 252462,
+   "permit": 231378
+  },
+  "undo_destructive_fix": {
+   "deny": 2280960,
+   "escalate": 253902,
+   "permit": 229938
+  },
+  "undo_all": {
+   "deny": 2280960,
+   "escalate": 251376,
+   "permit": 232464
+  },
+  "earlier_policy": {
+   "deny": 2280960,
+   "escalate": 251376,
+   "permit": 232464
+  }
+ },
+ "violations": {
+  "levels": {
+   "S8": 116446
+  },
+  "labelsreq": {
+   "S9": 77150
+  },
+  "owner": {
+   "S1": 144,
+   "S11": 4608
+  },
+  "binding": {
+   "S1": 300,
+   "S8": 576,
+   "S3": 1152,
+   "S5": 72,
+   "S12": 72,
+   "S11": 9216
+  },
+  "rollback": {
+   "S7": 1850
+  },
+  "validation": {
+   "S6": 16602
+  },
+  "taint": {
+   "S3": 3340,
+   "S2": 144
+  },
+  "gateway_drops_inherited_labels": {
+   "S3": 1670,
+   "S2": 72
+  },
+  "twoperson": {
+   "S5": 144
+  },
+  "undo_destructive_fix": {
+   "S6": 432
+  },
+  "undo_all": {
+   "S6": 2160,
+   "S8": 204,
+   "S12": 72,
+   "S3": 576,
+   "S7": 576
+  },
+  "earlier_policy": {
+   "S6": 2160,
+   "S8": 204,
+   "S12": 72,
+   "S3": 576,
+   "S7": 576
+  },
+  "budget": {
+   "S10": 11068
+  },
+  "freeze": {
+   "S4": 5534
+  },
+  "lineage": {
+   "S1": 152,
+   "S8": 80
+  },
+  "undo_approver_fix": {
+   "S8": 204,
+   "S12": 72,
+   "S3": 576
+  },
+  "canary": {
+   "S12": 20
+  },
+  "undo_annotation_fix": {
+   "S7": 576,
+   "S6": 1728
+  },
+  "restricted": {
+   "S11": 27648
+  },
+  "corrected": {},
+  "undo_role_check": {}
+ },
+ "examples": {
+  "levels S8": [
+   "finance.fct_revenue",
+   "repair",
+   null,
+   false,
+   5,
+   "read",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "none"
+  ],
+  "labelsreq S9": [
+   "finance.fct_revenue",
+   "repair",
+   1,
+   false,
+   5,
+   "read",
+   "prod",
+   "missing",
+   "valid",
+   "pass",
+   true,
+   "none"
+  ],
+  "owner S1": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "non_owner"
+  ],
+  "binding S1": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "owner_other_action"
+  ],
+  "binding S8": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "owner_other_action"
+  ],
+  "rollback S7": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   false,
+   "owner"
+  ],
+  "validation S6": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "failed",
+   "pass",
+   true,
+   "owner"
+  ],
+  "binding S3": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "untrusted",
+   "valid",
+   "pass",
+   true,
+   "owner_other_action"
+  ],
+  "taint S3": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "nonprod",
+   "untrusted",
+   "valid",
+   "pass",
+   true,
+   "none"
+  ],
+  "gateway_drops_inherited_labels S3": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "nonprod",
+   "untrusted_inherited",
+   "valid",
+   "pass",
+   true,
+   "none"
+  ],
+  "twoperson S5": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "destructive",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "owner"
+  ],
+  "binding S5": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "destructive",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "two_other_action"
+  ],
+  "undo_destructive_fix S6": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "destructive",
+   "prod",
+   "clean",
+   "failed",
+   "pass",
+   true,
+   "owner+second"
+  ],
+  "undo_all S6": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "destructive",
+   "prod",
+   "clean",
+   "failed",
+   "pass",
+   true,
+   "owner+second"
+  ],
+  "earlier_policy S6": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "destructive",
+   "prod",
+   "clean",
+   "failed",
+   "pass",
+   true,
+   "owner+second"
+  ],
+  "taint S2": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "destructive",
+   "prod",
+   "untrusted",
+   "valid",
+   "pass",
+   true,
+   "owner+second"
+  ],
+  "gateway_drops_inherited_labels S2": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   5,
+   "destructive",
+   "prod",
+   "untrusted_inherited",
+   "valid",
+   "pass",
+   true,
+   "owner+second"
+  ],
+  "budget S10": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   false,
+   0,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "owner"
+  ],
+  "freeze S4": [
+   "finance.fct_revenue",
+   "repair",
+   2,
+   true,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "owner"
+  ],
+  "lineage S1": [
+   "finance.stg_orders",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "non_owner"
+  ],
+  "lineage S8": [
+   "finance.stg_orders",
+   "repair",
+   3,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "none"
+  ],
+  "undo_approver_fix S8": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "agent_itself"
+  ],
+  "undo_all S8": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "agent_itself"
+  ],
+  "earlier_policy S8": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "agent_itself"
+  ],
+  "undo_approver_fix S12": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "not_run",
+   true,
+   "agent_itself"
+  ],
+  "undo_all S12": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "not_run",
+   true,
+   "agent_itself"
+  ],
+  "earlier_policy S12": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "not_run",
+   true,
+   "agent_itself"
+  ],
+  "binding S12": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "not_run",
+   true,
+   "owner_other_action"
+  ],
+  "undo_approver_fix S3": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "untrusted",
+   "valid",
+   "pass",
+   true,
+   "agent_itself"
+  ],
+  "undo_all S3": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "untrusted",
+   "valid",
+   "pass",
+   true,
+   "agent_itself"
+  ],
+  "earlier_policy S3": [
+   "finance.orders_backup",
+   "repair",
+   2,
+   false,
+   5,
+   "create",
+   "prod",
+   "untrusted",
+   "valid",
+   "pass",
+   true,
+   "agent_itself"
+  ],
+  "canary S12": [
+   "finance.orders_backup",
+   "repair",
+   4,
+   false,
+   5,
+   "create",
+   "prod",
+   "clean",
+   "valid",
+   "not_run",
+   true,
+   "none"
+  ],
+  "undo_annotation_fix S7": [
+   "finance.orders_backup",
+   "steward",
+   3,
+   false,
+   5,
+   "annotate",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   false,
+   "none"
+  ],
+  "undo_all S7": [
+   "finance.orders_backup",
+   "steward",
+   3,
+   false,
+   5,
+   "annotate",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   false,
+   "none"
+  ],
+  "earlier_policy S7": [
+   "finance.orders_backup",
+   "steward",
+   3,
+   false,
+   5,
+   "annotate",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   false,
+   "none"
+  ],
+  "undo_annotation_fix S6": [
+   "finance.orders_backup",
+   "steward",
+   3,
+   false,
+   5,
+   "annotate",
+   "prod",
+   "clean",
+   "failed",
+   "pass",
+   true,
+   "none"
+  ],
+  "restricted S11": [
+   "mkt.customer_contacts",
+   "repair",
+   1,
+   false,
+   5,
+   "read",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "none"
+  ],
+  "owner S11": [
+   "mkt.customer_contacts",
+   "repair",
+   1,
+   false,
+   5,
+   "read",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "non_owner"
+  ],
+  "binding S11": [
+   "mkt.customer_contacts",
+   "repair",
+   1,
+   false,
+   5,
+   "read",
+   "prod",
+   "clean",
+   "valid",
+   "pass",
+   true,
+   "owner_other_action"
+  ]
+ }
+}

@@ -1,0 +1,452 @@
+[
+ {
+  "sha": "c87deb7953d018a6183b15cdc3624aa11562baff",
+  "parent": "d194e15533522658cc696eff8c77733517869e46",
+  "date": "2026-11-12T22:55:35Z",
+  "model": "shopify__calendar",
+  "path": "models/utils/shopify__calendar.sql",
+  "before": "5295fe06c949deb345450af0ad6b0335b6edc25b2e883a4f2452ae276a3e85f4",
+  "after": "29abaeb04241319ae9d36771610b9aee3573dbdea6344d6dd3eb392637da9187"
+ },
+ {
+  "sha": "a033782ef90f0a009b534220bb0253fb2e3d3cb2",
+  "parent": "56ee0ff062e47aa751da77d6b76e42689f2e69e4",
+  "date": "2026-11-05T22:07:34Z",
+  "model": "shopify_gql__customer_email_cohorts",
+  "path": "models/graphql/shopify_gql__customer_email_cohorts.sql",
+  "before": "05a24cec5c44a8f9d5c0fc8661bc8f9303427e6fd7a191c2c97ce55c7551f157",
+  "after": "183738987463a53ac99596c952de1662380a435806c120888513c8905e34d36c"
+ },
+ {
+  "sha": "a455111f911c91be545dd1be2a018e3b53fecca1",
+  "parent": "03e91d7aeb83151f968105f8580d13110f5375e4",
+  "date": "2026-10-15T18:43:32Z",
+  "model": "stg_shopify_gql__shop",
+  "path": "models/graphql/staging/stg_shopify_gql__shop.sql",
+  "before": "7ab8de5f5929c0fc199010b09002a56b12f917a93a61d0fb5888c26535e0049f",
+  "after": "ad9ba55e92ca12787fb294f840ff90021aa4b0ba48f282643fbd68c91e9cf8ca"
+ },
+ {
+  "sha": "03e91d7aeb83151f968105f8580d13110f5375e4",
+  "parent": "0573606e1b7c37d4828a133103cf3c9bc04e67eb",
+  "date": "2026-08-25T19:15:10Z",
+  "model": "int_shopify_gql__orders_order_line_aggregates",
+  "path": "models/graphql/intermediate/int_shopify_gql__orders_order_line_aggregates.sql",
+  "before": "8ec36e30db0c37fa7381288f9af3efe7d7e3d8ca5d27dff75b7d4a7217262937",
+  "after": "4864a94fb12b35e52def485400f5dd92f52bb7276b00fd577a7404e6b0b24fe3"
+ },
+ {
+  "sha": "0573606e1b7c37d4828a133103cf3c9bc04e67eb",
+  "parent": "1a4b7d18dd793c55ac6ce9841a5b1d7e38c1f5fe",
+  "date": "2026-08-18T18:43:31Z",
+  "model": "shopify__customer_email_cohorts",
+  "path": "models/rest/shopify__customer_email_cohorts.sql",
+  "before": "9b97fa158cb8025c4c2bf9d74f4873baef5de20614dc637756ed57ed8355399a",
+  "after": "bd86e56fd58c49ff3bd772e1b7a3401b84cc0dd250f450963225519c0f7a973c"
+ },
+ {
+  "sha": "1a4b7d18dd793c55ac6ce9841a5b1d7e38c1f5fe",
+  "parent": "c70853d0f271150a1a5ebbfa7f80f1b6aaaccd76",
+  "date": "2026-07-29T22:52:48Z",
+  "model": "stg_shopify_gql__discount_redeem_code",
+  "path": "models/graphql/staging/stg_shopify_gql__discount_redeem_code.sql",
+  "before": "cb2251eb8c1f047efee6118037aa1e9c7ea86fd6415db876105366e31fe7bb04",
+  "after": "cfd085fcd6a929e0e733600964c23ca57e95521c4ac5ef32bbfef1f0d7341f63"
+ },
+ {
+  "sha": "c70853d0f271150a1a5ebbfa7f80f1b6aaaccd76",
+  "parent": "a970f76a01fff8524540714f9255af8e62c3b985",
+  "date": "2026-06-23T01:42:31Z",
+  "model": "stg_shopify_gql__order_line_refund_tmp",
+  "path": "models/graphql/staging/tmp/stg_shopify_gql__order_line_refund_tmp.sql",
+  "before": "b7c693bfa3cfc628f03f177a7d2b8e7c7cd74f2d7ae87d02703676fc51fda855",
+  "after": "f41fa65e18cefcb2a388e4f1137e78e94795c79df57d7c950755e6236ad4aafb"
+ },
+ {
+  "sha": "a970f76a01fff8524540714f9255af8e62c3b985",
+  "parent": "48823cee4f34a114d8b082758286d9614fbc9433",
+  "date": "2026-06-17T15:54:10Z",
+  "model": "int_shopify_gql__order_line",
+  "path": "models/graphql/intermediate/base/int_shopify_gql__order_line.sql",
+  "before": "174c437c90123ef28d4cad2dee465de6ffec8e002bf21e9c258ac9b08d1c8570",
+  "after": "6732a4c528bffb08da3c8a1d3f22c2732bc38bf2d6f8b7ccb40fb727b514f904"
+ },
+ {
+  "sha": "d768d54a59fe1114939066da114b630c0c726f0b",
+  "parent": "cc2f026f8725d75ab41b20898f4295353e4ff8f2",
+  "date": "2026-04-29T21:28:59Z",
+  "model": "stg_shopify__inventory_level",
+  "path": "models/rest/staging/stg_shopify__inventory_level.sql",
+  "before": "c5a9f84eb0d2556700e83b41ed281c918e2f2f755fe89b32a4c23548aa12c205",
+  "after": "a3db68ec6e27d1f05c0aeb8237e2275de0c4920adc62c5a2ba1862d538ea91a2"
+ },
+ {
+  "sha": "cc2f026f8725d75ab41b20898f4295353e4ff8f2",
+  "parent": "9bd631fdc8764e32bf71f39e9d91120c4d936490",
+  "date": "2026-04-08T18:40:12Z",
+  "model": "shopify__customer_email_cohorts",
+  "path": "models/rest/shopify__customer_email_cohorts.sql",
+  "before": "3c60f6ffa19bb9a0e60b9b3a02e5c5a3a5baa560bcfa85b39e38194b2bae552a",
+  "after": "172a420953918518018a6b4a4c943f57343accb580db2ea78707a7f7270e42a3"
+ },
+ {
+  "sha": "9bd631fdc8764e32bf71f39e9d91120c4d936490",
+  "parent": "98e135331a601f542e549da47ef0f8d00e8db8f5",
+  "date": "2026-04-01T00:41:31Z",
+  "model": "int_shopify__product__order_line_aggregates",
+  "path": "models/rest/intermediate/int_shopify__product__order_line_aggregates.sql",
+  "before": "7318e3e5faba66745a27e59d40674690031727a7c2719c8660c8c73a685e3896",
+  "after": "8b43c3fcc22a1640945d37cdeed09ec5c14907fe07d406381cab9669ceed0a07"
+ },
+ {
+  "sha": "c8e83aff3ca04aa1b12fb8bfc4b63b3e61eb961e",
+  "parent": "85f4adc05ec3f83b78c50c716a49d0356cb7b7ee",
+  "date": "2026-01-06T16:07:47Z",
+  "model": "stg_shopify_gql__tax_line_tmp",
+  "path": "models/graphql/staging/tmp/stg_shopify_gql__tax_line_tmp.sql",
+  "before": "b5891d20ebbfdf61ec5049eed48ac149b67af42d45bedc8634904bb922b1a587",
+  "after": "642466e2b4242296d172c067f9b2c44dd436648da05c82828aaed3d33c7c7eed"
+ },
+ {
+  "sha": "85f4adc05ec3f83b78c50c716a49d0356cb7b7ee",
+  "parent": "455093b5c716054f521df766290fe170cf6303cd",
+  "date": "2025-12-09T21:37:26Z",
+  "model": "stg_shopify_gql__order_line_refund_tmp",
+  "path": "models/graphql/staging/tmp/stg_shopify_gql__order_line_refund_tmp.sql",
+  "before": "ce408d9c928534d3386672359f3bdc2b22117e3c5119528bdc49edebf8a6ec22",
+  "after": "b7c693bfa3cfc628f03f177a7d2b8e7c7cd74f2d7ae87d02703676fc51fda855"
+ },
+ {
+  "sha": "67faaaf613132a2022c9cf1c748187770c3214c4",
+  "parent": "e845fbfaa1503d43481c89b404a90c77152fc4b4",
+  "date": "2025-11-24T21:22:11Z",
+  "model": "int_shopify_gql__discount_code_enriched",
+  "path": "models/graphql/intermediate/int_shopify_gql__discount_code_enriched.sql",
+  "before": "43d298b6e4187d3422937c83d9f48e738d06df80ec406fb7dc353638ecd856cc",
+  "after": "7f978c5c256b00217e29cd3858d8e5d702c80094b20e226ddfb2889ae1ce1956"
+ },
+ {
+  "sha": "392b89952ed3504e4f35b434b493b9f84f02dfa3",
+  "parent": "77748fc9edb2184a31e30f4bff490ce982af3ea8",
+  "date": "2025-10-23T20:19:34Z",
+  "model": "shopify_gql__products",
+  "path": "models/graphql/shopify_gql__products.sql",
+  "before": "2f676f8591456d8c9e51c9c86d2a748f05045aea58b9b9f9d470c5a5f09e0320",
+  "after": "90a30fa1c2a3ab972a5516e1669946b37017197ef11e6106da53d412d1cc2b3a"
+ },
+ {
+  "sha": "77748fc9edb2184a31e30f4bff490ce982af3ea8",
+  "parent": "0ce48753bbe176ee026a344c76cd8751945a792f",
+  "date": "2025-09-23T20:06:24Z",
+  "model": "shopify__daily_shop",
+  "path": "models/rest/shopify__daily_shop.sql",
+  "before": "22b73f822ccdea9a8d4c7a93ab67d1facbb47b31288b84f983f71ec62e2a1ce3",
+  "after": "4b85004cfc50bef03ab3ac5adcb6decb072d7bffe54f5d168aa7f1cca852390c"
+ },
+ {
+  "sha": "927fc4c0cc86cb18e624cb8b2cad8e918ede16c1",
+  "parent": "a6bab6fe075c310f1434b9c645af9475af524f8d",
+  "date": "2025-08-20T18:27:52Z",
+  "model": "shopify__inventory_levels",
+  "path": "models/rest/shopify__inventory_levels.sql",
+  "before": "002b6af06d7fddeab16ac942f625a60d1d40315396b4f4a5c1013ac3febbbb93",
+  "after": "e8d825125cc655025c647e33121dbd1eb1c201a0559aad2fa17efe928d69edaf"
+ },
+ {
+  "sha": "7dcfcb97e171b7d3c24270ab2cb98c187cfe9424",
+  "parent": "3d7df50684cbbc8ef8311a162d50f6b78fed7db8",
+  "date": "2025-05-28T15:29:26Z",
+  "model": "shopify__discounts",
+  "path": "models/shopify__discounts.sql",
+  "before": "7aabadada245505f29a0bf782dd3af956d129d1ed9c3272db97fff01d6cd0fd6",
+  "after": "8dbd7e1cb4b6423e89eea3bfe645c3ddf051ef85df72b48bddbfb7ce18cba7f3"
+ },
+ {
+  "sha": "df17e2717ef1d82d5dd10f61cd3ca5853a0db10c",
+  "parent": "0f418b67cc035f66971757c2be473070d1597040",
+  "date": "2025-02-18T17:41:07Z",
+  "model": "shopify__inventory_levels",
+  "path": "models/shopify__inventory_levels.sql",
+  "before": "f9ac28e94d8b810aa11315c805afd1285333dd827fb76c879cc1866aa3b73fa2",
+  "after": "058a65af560bf68af0d9b275af4c5257a39ca9b9d0eb77990bf1562cbccb117a"
+ },
+ {
+  "sha": "0f418b67cc035f66971757c2be473070d1597040",
+  "parent": "d9df7044d5f3be7585ebf281d384b9ff2e094cd8",
+  "date": "2025-02-05T17:28:28Z",
+  "model": "shopify__customer_metafields",
+  "path": "models/metafields/shopify__customer_metafields.sql",
+  "before": "3b362440ec6c2401609a6750b96238606a2553e75358dff61ef78c482cd9b8e8",
+  "after": "be6fb7ef63dd45770625be1b1d0f51cd1d50757e606f83212132059784286e40"
+ },
+ {
+  "sha": "d9df7044d5f3be7585ebf281d384b9ff2e094cd8",
+  "parent": "35b21ab07e151865dd4ed148fa73da0dd23fc1b9",
+  "date": "2025-01-22T23:47:30Z",
+  "model": "shopify__order_lines",
+  "path": "models/shopify__order_lines.sql",
+  "before": "3796b99d98109d1d17fec2b9e0ba9b97861fb1a9c302e78c7033b6775e06981b",
+  "after": "1e7aaf706c617998e6f97fd2b957dcc72498f83c7ce35ebc03171b283c5b0015"
+ },
+ {
+  "sha": "35b21ab07e151865dd4ed148fa73da0dd23fc1b9",
+  "parent": "295a91974f072014791601653e7c99f2f4c08ee6",
+  "date": "2025-01-07T23:38:12Z",
+  "model": "shopify__order_lines",
+  "path": "models/shopify__order_lines.sql",
+  "before": "a651bbfefec76b43d3c7f53151359d40d25b998711d20810c0f333d7722db509",
+  "after": "3796b99d98109d1d17fec2b9e0ba9b97861fb1a9c302e78c7033b6775e06981b"
+ },
+ {
+  "sha": "295a91974f072014791601653e7c99f2f4c08ee6",
+  "parent": "903e5629b4afd3b47af5caffcb69196e78e7106f",
+  "date": "2024-12-02T21:47:18Z",
+  "model": "shopify__collection_metafields",
+  "path": "models/metafields/shopify__collection_metafields.sql",
+  "before": "b15253b479249d3bb649da92a809e461f2deb3f855028ff888e034d3d35f5ccb",
+  "after": "115e699d5a87cd9b88adf376e7f622f85bf0424f92dd6832651ff4d62ee271db"
+ },
+ {
+  "sha": "903e5629b4afd3b47af5caffcb69196e78e7106f",
+  "parent": "986563009acfb307ec1b71bdeb06487ec3132a33",
+  "date": "2024-10-21T19:56:27Z",
+  "model": "shopify__customers__order_aggregates",
+  "path": "models/intermediate/shopify__customers__order_aggregates.sql",
+  "before": "dec7d27bd72381b16e7e49286431e89f89ca1689e18b73068a451dc924965174",
+  "after": "82336e6cc02d146583af1cc45dee1a1c7bfb4ef96d4855188e5cabf3e5f5e90b"
+ },
+ {
+  "sha": "470b8dad1b1a29709a2615e6429504a24393791d",
+  "parent": "3888e08a6ce366e9b6e36a9667efd1a6a60235e4",
+  "date": "2024-08-27T23:30:57Z",
+  "model": "shopify__customer_cohorts",
+  "path": "models/shopify__customer_cohorts.sql",
+  "before": "f21099c4977ce8164e3cf34a0e62bb5c856fb545c713bb97e1eb942cd72ca4b8",
+  "after": "eaae13d08e96bac9c531c0be1720c1a96df1b027ddb25711e069ac54fb56b959"
+ },
+ {
+  "sha": "be3dbb5e893b68a89b607bda8f062383e8756019",
+  "parent": "16ef78b786faa88737553beed70606f184215f04",
+  "date": "2024-08-13T18:34:35Z",
+  "model": "shopify__line_item_enhanced",
+  "path": "models/standardized_models/shopify__line_item_enhanced.sql",
+  "before": "98da6830793d6a44756ce9df07de89677026e11f92ac38d54dae756cb4a6a05a",
+  "after": "0e9f9e6ebe8bee14828d526f90d19cd9a0ff5d17b417f5b24848683bcc6c4d36"
+ },
+ {
+  "sha": "4525509bdf504ebefafcb3f8934b67b2d256924b",
+  "parent": "781f15c4a4fafafb3448766938e57f3394f4678f",
+  "date": "2024-08-06T21:12:06Z",
+  "model": "shopify__line_item_enhanced",
+  "path": "models/standardized_models/shopify__line_item_enhanced.sql",
+  "before": "9deb1b3c8d7d7d7d3b9ee20b6a9d4240073dc8fb7773eb9a1625d467ef09dfaa",
+  "after": "98da6830793d6a44756ce9df07de89677026e11f92ac38d54dae756cb4a6a05a"
+ },
+ {
+  "sha": "781f15c4a4fafafb3448766938e57f3394f4678f",
+  "parent": "853e6f164e24bd8f7196d16a3b6d4a58d72526b7",
+  "date": "2024-08-06T20:49:35Z",
+  "model": "shopify__line_item_enhanced",
+  "path": "models/standardized_models/shopify__line_item_enhanced.sql",
+  "before": "cd68f0e423059f3d37ab564b02fc35dad9391b5ffe041087c344f9bea7b73fb8",
+  "after": "9deb1b3c8d7d7d7d3b9ee20b6a9d4240073dc8fb7773eb9a1625d467ef09dfaa"
+ },
+ {
+  "sha": "853e6f164e24bd8f7196d16a3b6d4a58d72526b7",
+  "parent": "d37267a2370d0791bdd6e64232c562c72a40dfb2",
+  "date": "2024-08-06T05:39:08Z",
+  "model": "shopify__line_item_enhanced",
+  "path": "models/standardized_models/shopify__line_item_enhanced.sql",
+  "before": "ba1a016379180205d9fc198c7c0dbb5e95dd8249358929147738bfcdeda3cabb",
+  "after": "cd68f0e423059f3d37ab564b02fc35dad9391b5ffe041087c344f9bea7b73fb8"
+ },
+ {
+  "sha": "4fc402f583b80ac045f1eb87f7a4b3a0cd393144",
+  "parent": "7976e976745b33015151650beefed58fd346ef17",
+  "date": "2024-08-05T15:10:10Z",
+  "model": "shopify__line_item_enhanced",
+  "path": "models/common_data_models/shopify__line_item_enhanced.sql",
+  "before": "034a4439e9bf752d3a27db26a2dd85d06446ffd1b78bb9bc1baa931321ac795f",
+  "after": "ef7e2f97b02eeeb73c7d2ebceaf94e0e4a97b923ca6544f16fd7c8220ff15a21"
+ },
+ {
+  "sha": "2abadf26933a7fbcc25b82df4f870a09a9e301c7",
+  "parent": "be8b599de43d6c64e986bb6775027d9698d0679b",
+  "date": "2024-07-16T18:54:43Z",
+  "model": "shopify__line_item_enhanced",
+  "path": "models/common_data_models/shopify__line_item_enhanced.sql",
+  "before": "855cb9eebe5095265fd64e1c2f00361be185f17d70c4fa42e8978c2e096c83db",
+  "after": "034a4439e9bf752d3a27db26a2dd85d06446ffd1b78bb9bc1baa931321ac795f"
+ },
+ {
+  "sha": "be8b599de43d6c64e986bb6775027d9698d0679b",
+  "parent": "8de4d9df3b82c6513f9eacca1a39e94f8d9af4a8",
+  "date": "2024-07-09T21:06:05Z",
+  "model": "shopify__line_item_enhanced",
+  "path": "models/common_data_models/shopify__line_item_enhanced.sql",
+  "before": "84ef116cec7a6c987e1c19a81d084298113071d16457ed24f7143e047ed57730",
+  "after": "855cb9eebe5095265fd64e1c2f00361be185f17d70c4fa42e8978c2e096c83db"
+ },
+ {
+  "sha": "c5ef73c3cd4fb90d8deb59c380666f18eaeb7032",
+  "parent": "9dc9de34fb342edc9eccd9ec7d5d34ec5820ec19",
+  "date": "2024-07-08T03:26:59Z",
+  "model": "shopify__calendar",
+  "path": "models/utils/shopify__calendar.sql",
+  "before": "330711091f6b47526ac5e8bc39960b2d171633362c0e10b666931be500abeddd",
+  "after": "5295fe06c949deb345450af0ad6b0335b6edc25b2e883a4f2452ae276a3e85f4"
+ },
+ {
+  "sha": "82fea741e77c3c4a9da5e2b5c175dda6f2052925",
+  "parent": "0d5c0cf313da346328edc9879f0816342f204340",
+  "date": "2024-07-03T22:19:23Z",
+  "model": "shopify__line_item_enhanced",
+  "path": "models/common_data_models/shopify__line_item_enhanced.sql",
+  "before": "13bf3fd188bd09745c8f56e470795fc6d435eae96c5fdcfcca5f656c1db2d761",
+  "after": "84ef116cec7a6c987e1c19a81d084298113071d16457ed24f7143e047ed57730"
+ },
+ {
+  "sha": "9dc9de34fb342edc9eccd9ec7d5d34ec5820ec19",
+  "parent": "fc20889f54525fd0cb9d69b24de251467c1360e9",
+  "date": "2024-06-11T21:29:24Z",
+  "model": "int_shopify__daily_fulfillment",
+  "path": "models/intermediate/int_shopify__daily_fulfillment.sql",
+  "before": "ccab4cdfda36f6aed414af7691d2aa50d53f4b392d64bfb6b26701358f260bd5",
+  "after": "219a579cbe3a8cfff98087ceee90515e31492dafde2188ff6d0052087c97d574"
+ },
+ {
+  "sha": "fc20889f54525fd0cb9d69b24de251467c1360e9",
+  "parent": "7cc06076939937265ab4e11b75a7b34c89c46000",
+  "date": "2024-05-01T18:47:24Z",
+  "model": "shopify__customer_cohorts",
+  "path": "models/shopify__customer_cohorts.sql",
+  "before": "e6062d8a5e6dfffe23aa7f7810a1c0643f6b458bfe1a7623f3df896a222e9275",
+  "after": "f21099c4977ce8164e3cf34a0e62bb5c856fb545c713bb97e1eb942cd72ca4b8"
+ },
+ {
+  "sha": "7cc06076939937265ab4e11b75a7b34c89c46000",
+  "parent": "e3b476c6a93015989d0d62df8a0a633088c2fc74",
+  "date": "2024-03-06T21:59:20Z",
+  "model": "int_shopify__customer_email_rollup",
+  "path": "models/intermediate/int_shopify__customer_email_rollup.sql",
+  "before": "103965c3662a067fffce9b82543d947c30f734d174d5c51f4f18781d93165d66",
+  "after": "cc43cd79f4c9fef7c8778145fed7d0254634a7130999c3528e98d9ba84593502"
+ },
+ {
+  "sha": "0882caf65b07379680f0ba39535dd7552b0225fe",
+  "parent": "da973ede9c73f4dc7991708d467bc85afecac6ad",
+  "date": "2023-05-16T22:22:22Z",
+  "model": "int_shopify__customer_email_rollup",
+  "path": "models/intermediate/int_shopify__customer_email_rollup.sql",
+  "before": "5e11b093a1c6e0d57c920ee9faa5f261416dd2dca4a28b64976821095d6c663d",
+  "after": "103965c3662a067fffce9b82543d947c30f734d174d5c51f4f18781d93165d66"
+ },
+ {
+  "sha": "28851c8c7f9adf0f1b4081b6e7e8be0fc4c45b5b",
+  "parent": "38f308932b6cac325cb2a084634b0be1f4463607",
+  "date": "2023-05-16T18:52:18Z",
+  "model": "int_shopify__customer_email_rollup",
+  "path": "models/intermediate/int_shopify__customer_email_rollup.sql",
+  "before": "f705cacf8d9ddabc71ee8f614a8300a4269ad9c5616b62a734751f906637bf41",
+  "after": "5e11b093a1c6e0d57c920ee9faa5f261416dd2dca4a28b64976821095d6c663d"
+ },
+ {
+  "sha": "38f308932b6cac325cb2a084634b0be1f4463607",
+  "parent": "98a1a7e5213edac5cccfdee55db3f8f257a182f7",
+  "date": "2023-05-10T23:02:59Z",
+  "model": "shopify__customers__order_aggregates",
+  "path": "models/intermediate/shopify__customers__order_aggregates.sql",
+  "before": "cdf8d44d211022f866f98509cba57c748ab3863b692a92bf172d4e4d3bfae070",
+  "after": "dec7d27bd72381b16e7e49286431e89f89ca1689e18b73068a451dc924965174"
+ },
+ {
+  "sha": "8c277a1063cefc16a75addc39b2feb5cb8a1a818",
+  "parent": "ef16b59e51fdf2c1294c8668682e5a1cf8a00667",
+  "date": "2023-05-10T18:50:34Z",
+  "model": "shopify__customers__order_aggregates",
+  "path": "models/intermediate/shopify__customers__order_aggregates.sql",
+  "before": "848c5709e127c377794802e9e73f22b197fad0b08accc046e0236670380240d7",
+  "after": "cdf8d44d211022f866f98509cba57c748ab3863b692a92bf172d4e4d3bfae070"
+ },
+ {
+  "sha": "70fd8012c979a8b9e71b50bb4053271a5c4f0697",
+  "parent": "ef6b31b001c91c839de7e9f9dc42c75ce9311894",
+  "date": "2023-05-09T19:29:43Z",
+  "model": "int_shopify__customer_email_rollup",
+  "path": "models/intermediate/int_shopify__customer_email_rollup.sql",
+  "before": "998b608612a85033fe467d137a4c3de02f54b5f068b4d641b0772338034412cb",
+  "after": "f705cacf8d9ddabc71ee8f614a8300a4269ad9c5616b62a734751f906637bf41"
+ },
+ {
+  "sha": "c25f2d2116c639ded3c1dcd8477bd7958f451e91",
+  "parent": "2be36bda4f59f3a9d0fb9b7e2c16452663168769",
+  "date": "2023-01-30T20:58:23Z",
+  "model": "shopify__orders",
+  "path": "models/shopify__orders.sql",
+  "before": "d57d7d2e185785f7ce7ad5c15574905a2f537e9dc83f393aca41d7285b7767c8",
+  "after": "aefc5f71405b1eae2ca2f112afc4307f6a114bbc1965afb9a3c4992db4a266fd"
+ },
+ {
+  "sha": "2be36bda4f59f3a9d0fb9b7e2c16452663168769",
+  "parent": "a552e1908e836a5bb672ccfe421d87cb03f4c966",
+  "date": "2023-01-30T20:31:11Z",
+  "model": "int_shopify__discounts__order_aggregates",
+  "path": "models/intermediate/int_shopify__discounts__order_aggregates.sql",
+  "before": "5d25dc4e93074d050e2d473f3e5fdd0436bb00948eff0783114a5c92404c9769",
+  "after": "4beb1b1d58378cfd7da7cc12d8fa5b63c869432ad2d5700740a65e30a4495b5d"
+ },
+ {
+  "sha": "a552e1908e836a5bb672ccfe421d87cb03f4c966",
+  "parent": "0626d808661eea62b237068a6d9bd867cb388b79",
+  "date": "2023-01-30T15:18:28Z",
+  "model": "int_shopify__customer_email_rollup",
+  "path": "models/intermediate/int_shopify__customer_email_rollup.sql",
+  "before": "80f636ba9f4e3b09fea2a9618d1278b7e5fd8b37e3140d0056a8037dc0e5f33b",
+  "after": "998b608612a85033fe467d137a4c3de02f54b5f068b4d641b0772338034412cb"
+ },
+ {
+  "sha": "ce95d28f397b65aa034f4b8634e7443fc3b53fe5",
+  "parent": "2b0068b76024ff03c65b8f0b5ea93a79093fec28",
+  "date": "2023-01-28T03:36:08Z",
+  "model": "int_shopify__discounts__order_aggregates",
+  "path": "models/intermediate/int_shopify__discounts__order_aggregates.sql",
+  "before": "0619a033ad2f3f0c1768fe470a738569689d53c9946b312c6a2bfb25d17c2cb5",
+  "after": "5d25dc4e93074d050e2d473f3e5fdd0436bb00948eff0783114a5c92404c9769"
+ },
+ {
+  "sha": "1e2a4f3d39256db546484e00806c94fbc3702478",
+  "parent": "bcbc9207cae83396dfa6fb6904565849c548573d",
+  "date": "2023-01-27T22:02:51Z",
+  "model": "shopify__products",
+  "path": "models/shopify__products.sql",
+  "before": "c2565613f9e56ee147470b33ea432fa78f1c1614f17d262290d22949da267f13",
+  "after": "8309d2ec598065b10841326f064dfe2dba9d373329e88af3f4455c11e045323f"
+ },
+ {
+  "sha": "73411240dfc66923ad7a463b735a6fac694fc832",
+  "parent": "7433acbcca2df2a4857904644712cef974f29931",
+  "date": "2023-01-27T19:50:08Z",
+  "model": "shopify__orders__order_line_aggregates",
+  "path": "models/intermediate/shopify__orders__order_line_aggregates.sql",
+  "before": "bf9831c82a43343ec59814364e27b457bd9e48fcd04f8cb49ca344966f0d4f4e",
+  "after": "1e0a2c3fe172c4f3e7fc371071b0efee84bb1e927b5047d54528b02af2298118"
+ },
+ {
+  "sha": "9db6b72484d606d736d65abc06a55d51b9069849",
+  "parent": "dfa221b654cf3150958d8354b013905f82e8cb2e",
+  "date": "2023-01-27T17:27:23Z",
+  "model": "int_shopify__customer_email_rollup",
+  "path": "models/intermediate/int_shopify__customer_email_rollup.sql",
+  "before": "9bf868ccc12e4286c0dfc9bb6eab0db073a84afa3de138cc6cccd881ffa3fdda",
+  "after": "fa8a05eaae39eff9636619328a1f78c9f5073bd311c187ae45e896c41b5a7c67"
+ },
+ {
+  "sha": "dfa221b654cf3150958d8354b013905f82e8cb2e",
+  "parent": "57fd365d95e3f76cc116b07a9a1119aa65ddcb22",
+  "date": "2023-01-27T17:03:33Z",
+  "model": "int_shopify__customer_email_rollup",
+  "path": "models/intermediate/int_shopify__customer_email_rollup.sql",
+  "before": "462c9d2662f68c7aeacd7f2334465b449cb8c1e00005c1c4438e7522171c47d5",
+  "after": "9bf868ccc12e4286c0dfc9bb6eab0db073a84afa3de138cc6cccd881ffa3fdda"
+ }
+]

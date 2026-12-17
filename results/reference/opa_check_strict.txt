@@ -1,0 +1,2 @@
+opa check --strict policy
+no errors

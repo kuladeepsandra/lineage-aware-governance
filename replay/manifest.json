@@ -1,0 +1,111 @@
+{
+  "bundles": {
+    "gov-2026.11.1": {
+      "policy": "policy/agentgate.rego",
+      "policyDigest": "sha256:2688d85249819a45c34ed6e8fe387a75bd0c63fed26f7a65defef346665b133a",
+      "state": "replay/state/gov-2026.11.1.json",
+      "stateHolds": "registry, role table, validators, catalogue, lineage"
+    }
+  },
+  "events": [
+    {
+      "event": "events/c1.json",
+      "runId": "227f12eb-f9bd-738f-a8ca-81b7f9629978",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": false,
+        "marketing": false
+      },
+      "budgetRemaining": 12,
+      "expected": "permit"
+    },
+    {
+      "event": "events/c2.json",
+      "runId": "628aa574-00c9-7a05-a075-238a0b78a3fd",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": false,
+        "marketing": false
+      },
+      "budgetRemaining": 12,
+      "expected": "permit"
+    },
+    {
+      "event": "events/c3.json",
+      "runId": "0ae1910b-a03e-7270-a419-49b854a9ddc6",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": false,
+        "marketing": false
+      },
+      "budgetRemaining": 12,
+      "expected": "deny"
+    },
+    {
+      "event": "events/c4.json",
+      "runId": "8dad79e3-b624-7867-ace1-d2751757628f",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": true,
+        "marketing": false
+      },
+      "budgetRemaining": 5,
+      "expected": "deny"
+    },
+    {
+      "event": "events/c5.json",
+      "runId": "3386e905-8f0f-7415-ad16-5e0b33aad79a",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": false,
+        "marketing": false
+      },
+      "budgetRemaining": 12,
+      "expected": "permit"
+    },
+    {
+      "event": "events/c6.json",
+      "runId": "a4450574-2588-7767-afe8-f2330891f48f",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": false,
+        "marketing": false
+      },
+      "budgetRemaining": 12,
+      "expected": "permit"
+    },
+    {
+      "event": "events/c7.json",
+      "runId": "e69bd082-6a3c-7985-a4f8-aa9ece194566",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": false,
+        "marketing": false
+      },
+      "budgetRemaining": 12,
+      "expected": "permit"
+    },
+    {
+      "event": "events/c8a.json",
+      "runId": "7a366f0e-aaab-7a1b-a857-a6500f9d8d7f",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": false,
+        "marketing": false
+      },
+      "budgetRemaining": 40,
+      "expected": "permit"
+    },
+    {
+      "event": "events/c8b.json",
+      "runId": "011f0a8d-3ba4-7be9-a54c-b596f9994758",
+      "bundleVersion": "gov-2026.11.1",
+      "freeze": {
+        "finance": false,
+        "marketing": false
+      },
+      "budgetRemaining": 12,
+      "expected": "deny"
+    }
+  ]
+}

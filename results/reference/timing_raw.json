@@ -1,0 +1,763 @@
+{
+ "command": "opa bench --format json",
+ "runs_per_input": 3,
+ "system": "System: Windows 11, Intel64 Family 6 Model 142 Stepping 10, GenuineIntel, Python 3.15.2, OPA Version: 1.23.0.",
+ "runs": [
+  {
+   "input": "c2_proposal_permit",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4732,
+   "nanoseconds": 1162797700
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4590,
+   "nanoseconds": 1161723400
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4605,
+   "nanoseconds": 1116210500
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 7243,
+   "nanoseconds": 1046851700
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 6945,
+   "nanoseconds": 1028529900
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 7678,
+   "nanoseconds": 1178523500
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17985,
+   "nanoseconds": 1190068600
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17263,
+   "nanoseconds": 1246093100
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17480,
+   "nanoseconds": 1181148500
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 12433,
+   "nanoseconds": 1164062300
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 12976,
+   "nanoseconds": 1202463500
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 10000,
+   "nanoseconds": 1242106900
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 9232,
+   "nanoseconds": 1133509500
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 8691,
+   "nanoseconds": 1073417000
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 8744,
+   "nanoseconds": 1078675000
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 7609,
+   "nanoseconds": 1168278600
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 7522,
+   "nanoseconds": 1087776800
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 7435,
+   "nanoseconds": 1047565300
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 8094,
+   "nanoseconds": 1185270100
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 7279,
+   "nanoseconds": 1081215800
+  },
+  {
+   "input": "c2_proposal_permit",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 7508,
+   "nanoseconds": 1096080200
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4896,
+   "nanoseconds": 1155922900
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4882,
+   "nanoseconds": 1153998800
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4882,
+   "nanoseconds": 1228549900
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 7818,
+   "nanoseconds": 1136112100
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 7500,
+   "nanoseconds": 1024670000
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 7644,
+   "nanoseconds": 1056500400
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17683,
+   "nanoseconds": 1234427300
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17816,
+   "nanoseconds": 1201315400
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17595,
+   "nanoseconds": 1196995000
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 10000,
+   "nanoseconds": 1067233700
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 11650,
+   "nanoseconds": 1164212400
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 10000,
+   "nanoseconds": 1029944400
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 8278,
+   "nanoseconds": 1131259800
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 8612,
+   "nanoseconds": 1185853400
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 7881,
+   "nanoseconds": 1034478500
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 6855,
+   "nanoseconds": 1038933500
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 7897,
+   "nanoseconds": 1197635300
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 6705,
+   "nanoseconds": 1007806000
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 6608,
+   "nanoseconds": 1056712600
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 6794,
+   "nanoseconds": 1132273900
+  },
+  {
+   "input": "c1_proposal_escalate",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 6529,
+   "nanoseconds": 1028285300
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4160,
+   "nanoseconds": 1203483200
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "../policy/agentgate.rego",
+   "operations": 3993,
+   "nanoseconds": 1123092100
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "../policy/agentgate.rego",
+   "operations": 3907,
+   "nanoseconds": 1098700700
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 6538,
+   "nanoseconds": 1182503900
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 7004,
+   "nanoseconds": 1173234600
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 6094,
+   "nanoseconds": 1028686800
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 18220,
+   "nanoseconds": 1220890000
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17637,
+   "nanoseconds": 1175962600
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17902,
+   "nanoseconds": 1211657200
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 10000,
+   "nanoseconds": 1156819000
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 9844,
+   "nanoseconds": 1110409000
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 10000,
+   "nanoseconds": 1230248300
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 5121,
+   "nanoseconds": 1042191200
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 4873,
+   "nanoseconds": 1003447000
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 5266,
+   "nanoseconds": 1053242100
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 3921,
+   "nanoseconds": 1015706800
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 4692,
+   "nanoseconds": 1123485700
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 4442,
+   "nanoseconds": 1031717700
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 5988,
+   "nanoseconds": 1039171700
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 6343,
+   "nanoseconds": 1085145100
+  },
+  {
+   "input": "c1_after_human_permit",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 6208,
+   "nanoseconds": 1068835600
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "../policy/agentgate.rego",
+   "operations": 5024,
+   "nanoseconds": 1164823900
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4652,
+   "nanoseconds": 1196066200
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4742,
+   "nanoseconds": 1143576900
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 8310,
+   "nanoseconds": 1173048400
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 8527,
+   "nanoseconds": 1158586500
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 8240,
+   "nanoseconds": 1097430600
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 18151,
+   "nanoseconds": 1206591500
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17408,
+   "nanoseconds": 1183364400
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17959,
+   "nanoseconds": 1191022900
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 17360,
+   "nanoseconds": 1215689600
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 17344,
+   "nanoseconds": 1203185900
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 16773,
+   "nanoseconds": 1178126200
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 17413,
+   "nanoseconds": 1200825600
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 17028,
+   "nanoseconds": 1221143400
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 17140,
+   "nanoseconds": 1254780900
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 15075,
+   "nanoseconds": 1114590800
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 16446,
+   "nanoseconds": 1195073900
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 16471,
+   "nanoseconds": 1213662500
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 15883,
+   "nanoseconds": 1270673200
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 12834,
+   "nanoseconds": 1004480800
+  },
+  {
+   "input": "c3_proposal_deny",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 16021,
+   "nanoseconds": 1185878100
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4452,
+   "nanoseconds": 1193786900
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4159,
+   "nanoseconds": 1175284500
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "../policy/agentgate.rego",
+   "operations": 4089,
+   "nanoseconds": 1247934500
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 6892,
+   "nanoseconds": 1036336600
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 6698,
+   "nanoseconds": 1047104100
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 7458,
+   "nanoseconds": 1116522200
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17866,
+   "nanoseconds": 1202750500
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17919,
+   "nanoseconds": 1304447500
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17642,
+   "nanoseconds": 1177554100
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 17450,
+   "nanoseconds": 1223280800
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 16916,
+   "nanoseconds": 1174412100
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 17114,
+   "nanoseconds": 1224640400
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 17181,
+   "nanoseconds": 1196191300
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 16755,
+   "nanoseconds": 1171226200
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 17301,
+   "nanoseconds": 1201437800
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 16516,
+   "nanoseconds": 1232152500
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 16478,
+   "nanoseconds": 1258568000
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 13885,
+   "nanoseconds": 1054995000
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 16400,
+   "nanoseconds": 1185530500
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 15258,
+   "nanoseconds": 1169090000
+  },
+  {
+   "input": "destructive_two_person_permits",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 16520,
+   "nanoseconds": 1196765100
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "../policy/agentgate.rego",
+   "operations": 7500,
+   "nanoseconds": 1073981300
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "../policy/agentgate.rego",
+   "operations": 6952,
+   "nanoseconds": 1035170600
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "../policy/agentgate.rego",
+   "operations": 7333,
+   "nanoseconds": 1057925200
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 10000,
+   "nanoseconds": 1041992200
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 10000,
+   "nanoseconds": 1108268500
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "policy_variants/earlier_policy/agentgate.rego",
+   "operations": 10000,
+   "nanoseconds": 1091246700
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 18148,
+   "nanoseconds": 1204347700
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17562,
+   "nanoseconds": 1235141500
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B1/agentgate.rego",
+   "operations": 17961,
+   "nanoseconds": 1200066400
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 14854,
+   "nanoseconds": 1217642800
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 14476,
+   "nanoseconds": 1187540300
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B2/agentgate.rego",
+   "operations": 14746,
+   "nanoseconds": 1224977100
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 14700,
+   "nanoseconds": 1222109100
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 14689,
+   "nanoseconds": 1222869000
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B3/agentgate.rego",
+   "operations": 14636,
+   "nanoseconds": 1290636200
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 14312,
+   "nanoseconds": 1232560900
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 14227,
+   "nanoseconds": 1221327600
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B4/agentgate.rego",
+   "operations": 13550,
+   "nanoseconds": 1157544200
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 13710,
+   "nanoseconds": 1324822000
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 14094,
+   "nanoseconds": 1244132500
+  },
+  {
+   "input": "ordinary_read_permits",
+   "policy": "baseline_policies/B5/agentgate.rego",
+   "operations": 13546,
+   "nanoseconds": 1149106500
+  }
+ ]
+}

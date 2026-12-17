@@ -1,0 +1,47 @@
+position,repository,stars,licence,dbt_project_yml_in_root,sql_files_under_models,result
+1,DataTalksClub/data-engineering-zoomcamp,47478,None,no,,fails condition 1: no dbt_project.yml in the root
+2,mage-ai/mage-ai,8858,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+3,evidence-dev/evidence,7197,MIT,no,,fails condition 1: no dbt_project.yml in the root
+4,lightdash/lightdash,6297,NOASSERTION,no,,fails condition 1: no dbt_project.yml in the root
+5,SQLMesh/sqlmesh,3383,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+6,datafold/data-diff,2981,MIT,no,,fails condition 1: no dbt_project.yml in the root
+7,sodadata/soda-core,2474,NOASSERTION,no,,fails condition 1: no dbt_project.yml in the root
+8,elementary-data/elementary,2449,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+9,Hiflylabs/awesome-dbt,1762,GPL-3.0,no,,fails condition 1: no dbt_project.yml in the root
+10,slothflowlabs/duckle,1613,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+11,re-data/re-data,1575,NOASSERTION,no,,fails condition 1: no dbt_project.yml in the root
+12,duckdb/dbt-duckdb,1380,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+13,astronomer/astronomer-cosmos,1292,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+14,calogica/dbt-expectations,1239,Apache-2.0,yes,0,fails condition 4: 0 SQL files under models/
+15,datacontract/datacontract-cli,1137,MIT,no,,fails condition 1: no dbt_project.yml in the root
+16,ankurchavda/streamify,937,None,no,,fails condition 1: no dbt_project.yml in the root
+17,zoltanctoth/complete-dbt-bootcamp-zero-to-hero,853,NOASSERTION,no,,fails condition 1: no dbt_project.yml in the root
+18,fal-ai/dbt-fal,847,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+19,AltimateAI/altimate-code,826,MIT,no,,fails condition 1: no dbt_project.yml in the root
+20,kuwala-io/kuwala,810,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+21,dbt-checkpoint/dbt-checkpoint,774,MIT,no,,fails condition 1: no dbt_project.yml in the root
+22,z3z1ma/dbt-osmosis,641,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+23,gouline/dbt-metabase,626,MIT,no,,fails condition 1: no dbt_project.yml in the root
+24,dbt-labs/dbt-mcp,626,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+25,dbt-labs/dbt-charts,616,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+26,Datavault-UK/automate-dv,599,Apache-2.0,yes,0,fails condition 4: 0 SQL files under models/
+27,posit-dev/pointblank,594,MIT,no,,fails condition 1: no dbt_project.yml in the root
+28,AltimateAI/vscode-dbt-power-user,585,MIT,no,,fails condition 1: no dbt_project.yml in the root
+29,tconbeer/sqlfmt,550,NOASSERTION,no,,fails condition 1: no dbt_project.yml in the root
+30,dcaribou/transfermarkt-datasets,537,CC0-1.0,no,,fails condition 1: no dbt_project.yml in the root
+31,elementary-data/dbt-data-reliability,531,Apache-2.0,yes,30,fails condition 4: 30 SQL files under models/
+32,InfuseAI/piperider,494,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+33,DataRecce/recce,485,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+34,astronomer/agents,469,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+35,zsvoboda/ngods-stocks,455,BSD-3-Clause,no,,fails condition 1: no dbt_project.yml in the root
+36,gocardless/airflow-dbt,415,MIT,no,,fails condition 1: no dbt_project.yml in the root
+37,dbt-labs/jaffle-shop,413,None,yes,13,"fails condition 4: 13 SQL files under models/, and condition 3: no licence found"
+38,brooklyn-data/dbt_artifacts,409,Apache-2.0,yes,46,fails condition 4: 46 SQL files under models/
+39,l-mds/local-data-stack,407,None,no,,fails condition 1: no dbt_project.yml in the root
+40,beehive-lab/mambo,400,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+41,databricks/dbt-databricks,393,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+42,ClickHouse/dbt-clickhouse,370,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+43,davidzajac1/zillacode,366,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+44,tellery/tellery,359,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+45,airflow-plugins/Example-Airflow-DAGs,349,Apache-2.0,no,,fails condition 1: no dbt_project.yml in the root
+46,tuva-health/tuva-core,333,Apache-2.0,yes,337,selected

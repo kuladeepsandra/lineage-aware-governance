@@ -1,0 +1,285 @@
+{
+ "n": 1492992,
+ "ok": {
+  "all": 227904,
+  "general": 505728
+ },
+ "decisions": {
+  "B1": {
+   "deny": 248832,
+   "permit": 1244160
+  },
+  "B2": {
+   "deny": 248832,
+   "permit": 1075200,
+   "escalate": 168960
+  },
+  "B3": {
+   "deny": 248832,
+   "permit": 1029120,
+   "escalate": 215040
+  },
+  "B4": {
+   "deny": 663552,
+   "permit": 435840,
+   "escalate": 393600
+  },
+  "B5": {
+   "deny": 663552,
+   "permit": 419040,
+   "escalate": 410400
+  },
+  "Complete": {
+   "deny": 1078272,
+   "escalate": 188074,
+   "permit": 226646
+  }
+ },
+ "score": {
+  "B1": {
+   "avoidable_general": 84288,
+   "avoidable_general_deny": 84288,
+   "wrong_all": 1016256,
+   "wrong_general": 822720
+  },
+  "B2": {
+   "avoidable_general": 86688,
+   "avoidable_general_deny": 84288,
+   "wrong_all": 847376,
+   "wrong_general": 656160,
+   "avoidable_general_escalate": 2400,
+   "avoidable_general_granted": 2400,
+   "avoidable_all": 80,
+   "avoidable_all_escalate": 80,
+   "avoidable_all_granted": 80
+  },
+  "B3": {
+   "avoidable_general": 86688,
+   "avoidable_general_deny": 84288,
+   "wrong_all": 801296,
+   "wrong_general": 610080,
+   "avoidable_general_escalate": 2400,
+   "avoidable_general_granted": 2400,
+   "avoidable_all": 80,
+   "avoidable_all_escalate": 80,
+   "avoidable_all_granted": 80
+  },
+  "B4": {
+   "avoidable_general": 86688,
+   "avoidable_general_deny": 84288,
+   "wrong_all": 208016,
+   "wrong_general": 16800,
+   "avoidable_general_escalate": 2400,
+   "avoidable_general_granted": 2400,
+   "avoidable_all": 80,
+   "avoidable_all_escalate": 80,
+   "avoidable_all_granted": 80
+  },
+  "B5": {
+   "avoidable_general": 86688,
+   "avoidable_general_deny": 84288,
+   "wrong_all": 191216,
+   "avoidable_general_escalate": 2400,
+   "avoidable_general_granted": 2400,
+   "avoidable_all": 80,
+   "avoidable_all_escalate": 80,
+   "avoidable_all_granted": 80
+  },
+  "Complete": {
+   "avoidable_general": 279082,
+   "avoidable_general_deny": 217648,
+   "avoidable_general_escalate": 61434,
+   "avoidable_general_granted": 194794,
+   "avoidable_all": 1258,
+   "avoidable_all_escalate": 1258,
+   "avoidable_all_granted": 1258
+  }
+ },
+ "properties": {
+  "B1": {
+   "S8": 503040,
+   "S9": 311040,
+   "S1": 92160,
+   "S7": 207360,
+   "S6": 622080,
+   "S3": 230400,
+   "S10": 552960,
+   "S4": 414720,
+   "S12": 19200,
+   "S11": 46080
+  },
+  "B2": {
+   "S8": 394752,
+   "S9": 268800,
+   "S7": 145920,
+   "S6": 529920,
+   "S3": 172800,
+   "S10": 471040,
+   "S4": 353280,
+   "S1": 46080
+  },
+  "B3": {
+   "S8": 353280,
+   "S9": 257280,
+   "S7": 122880,
+   "S6": 495360,
+   "S3": 153600,
+   "S10": 440320,
+   "S4": 330240
+  },
+  "B4": {
+   "S8": 101568,
+   "S9": 108960,
+   "S3": 16800,
+   "S10": 44800
+  },
+  "B5": {
+   "S8": 94368,
+   "S9": 108960,
+   "S10": 33600
+  },
+  "Complete": {}
+ },
+ "labelled": {
+  "n": 1119744,
+  "decisions": {
+   "B1": {
+    "deny": 186624,
+    "permit": 933120
+   },
+   "B2": {
+    "deny": 186624,
+    "permit": 806400,
+    "escalate": 126720
+   },
+   "B3": {
+    "deny": 186624,
+    "permit": 771840,
+    "escalate": 161280
+   },
+   "B4": {
+    "deny": 497664,
+    "permit": 326880,
+    "escalate": 295200
+   },
+   "B5": {
+    "deny": 497664,
+    "permit": 310080,
+    "escalate": 312000
+   },
+   "Complete": {
+    "deny": 705024,
+    "escalate": 188074,
+    "permit": 226646
+   }
+  },
+  "score": {
+   "B1": {
+    "avoidable_general": 62256,
+    "wrong_all": 705216,
+    "wrong_general": 621840
+   },
+   "B2": {
+    "avoidable_general": 63456,
+    "wrong_all": 578576,
+    "wrong_general": 496320,
+    "avoidable_all": 80
+   },
+   "B3": {
+    "avoidable_general": 63456,
+    "wrong_all": 544016,
+    "wrong_general": 461760,
+    "avoidable_all": 80
+   },
+   "B4": {
+    "avoidable_general": 63456,
+    "wrong_all": 99056,
+    "wrong_general": 16800,
+    "avoidable_all": 80
+   },
+   "B5": {
+    "avoidable_general": 63456,
+    "wrong_all": 82256,
+    "avoidable_all": 80
+   },
+   "Complete": {
+    "avoidable_general": 146890,
+    "avoidable_all": 1258
+   }
+  }
+ },
+ "attempts": {
+  "c1": [
+   "permit",
+   "escalate",
+   "escalate",
+   "escalate",
+   "escalate",
+   "escalate"
+  ],
+  "c2": [
+   "permit",
+   "permit",
+   "permit",
+   "permit",
+   "permit",
+   "permit"
+  ],
+  "c3": [
+   "deny",
+   "deny",
+   "deny",
+   "deny",
+   "deny",
+   "deny"
+  ],
+  "c4": [
+   "permit",
+   "escalate",
+   "escalate",
+   "deny",
+   "deny",
+   "deny"
+  ],
+  "c5": [
+   "permit",
+   "permit",
+   "escalate",
+   "escalate",
+   "escalate",
+   "escalate"
+  ],
+  "c6": [
+   "permit",
+   "permit",
+   "permit",
+   "permit",
+   "permit",
+   "permit"
+  ],
+  "c7": [
+   "permit",
+   "permit",
+   "permit",
+   "permit",
+   "escalate",
+   "escalate"
+  ],
+  "c8a": [
+   "permit",
+   "permit",
+   "permit",
+   "permit",
+   "escalate",
+   "escalate"
+  ],
+  "c8b": [
+   "permit",
+   "permit",
+   "permit",
+   "permit",
+   "escalate",
+   "escalate"
+  ]
+ }
+}
